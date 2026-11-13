@@ -4,7 +4,7 @@ blueprint: page
 title: 'Inscriptions et dossards'
 author: 668b8e8a-6f34-46cf-8776-6e9724209df3
 updated_by: 668b8e8a-6f34-46cf-8776-6e9724209df3
-updated_at: 1793882560
+updated_at: 1794561227
 use_meta_keywords: false
 no_index_page: false
 no_follow_links: false
@@ -413,7 +413,7 @@ content:
             content:
               -
                 type: text
-                text: 'Samedi 12 décembre 2026, dès 9h.'
+                text: 'Samedi 12 décembre 2026, dès 8h30.'
       -
         type: listItem
         content:

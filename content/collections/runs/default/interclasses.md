@@ -3,7 +3,7 @@ id: ecad7304-7aa8-4778-97db-8596e9596fee
 blueprint: run
 title: Interclasses
 updated_by: 668b8e8a-6f34-46cf-8776-6e9724209df3
-updated_at: 1793882513
+updated_at: 1794561215
 icon: 'noto:school-backpack'
 use_meta_keywords: false
 no_index_page: false
@@ -938,7 +938,7 @@ content:
     content:
       -
         type: text
-        text: "Les dossards doivent être retirés à partir de 9h30 par l'accompagnateur responsable à la salle de sport du Collège de la Planta, situé à droite en haut de l'avenue de la Gare (Aula de la Planta)."
+        text: "Les dossards doivent être retirés à partir de 8h30 par l'accompagnateur responsable à la salle de sport du Collège de la Planta, situé à droite en haut de l'avenue de la Gare (Aula de la Planta)."
   -
     type: paragraph
     attrs:
