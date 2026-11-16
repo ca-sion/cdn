@@ -1,0 +1,33 @@
+{{ if marketing:charity_enabled && marketing:charity_logo }}
+<section id="coup-de-coeur">
+    <div class="mx-auto w-full max-w-7xl px-5 py-8 md:px-10 md:py-12 lg:py-16" data-aos="fade-up">
+        <div class="relative grid items-center gap-8 rounded-2xl border border-solid border-black bg-white p-8 [box-shadow:rgb(0,_0,_0)_9px_9px] md:grid-cols-[2fr_3fr] md:gap-12 md:p-12">
+            {{ if marketing:charity_badge }}
+            <div class="absolute -top-5 left-8 inline-flex items-center gap-2 rounded-full border border-solid border-black bg-[#c0d1ff] px-4 py-2 text-sm font-semibold [box-shadow:rgb(0,_0,_0)_0px_3px]">
+                <iconify-icon icon="noto:red-heart" height="18"></iconify-icon>
+                {{ marketing:charity_badge }}
+            </div>
+            {{ /if }}
+
+            <div class="flex items-center justify-center rounded-xl bg-[#c0d1ff]/40 p-8 md:p-10">
+                <img src="{{ glide :src="marketing:charity_logo" width="640" format="png" }}"
+                    alt="{{ marketing:charity_logo:alt ?? marketing:charity_name }}"
+                    class="h-auto w-full max-w-[320px]" loading="lazy" />
+            </div>
+
+            <div>
+                {{ if marketing:charity_title }}
+                <h2 class="mb-4 text-3xl font-semibold md:text-4xl">{{ marketing:charity_title }}</h2>
+                {{ /if }}
+                <div class="prose prose-lg max-w-none text-[#636262] prose-strong:text-black">
+                    {{ marketing:charity_content }}
+                </div>
+                {{ if marketing:charity_link }}
+                <a href="{{ marketing:charity_link }}" target="_blank" rel="noopener"
+                    class="button-primary mt-6 w-full sm:w-auto">{{ marketing:charity_link_label ?? marketing:charity_name }}</a>
+                {{ /if }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ /if }}

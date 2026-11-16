@@ -1,1 +1,8 @@
-{  }
+charity_enabled: true
+charity_badge: 'Coup de cœur 2026'
+charity_name: 'Secours d''hiver Valais romand'
+charity_logo: partners/secours-hiver-logo.png
+charity_title: 'Quand la solidarité fait la différence'
+charity_content: '<p><strong>Derrière chaque difficulté financière, il y a une personne, une famille, une histoire.</strong> Le Secours d’hiver Valais romand aide concrètement celles et ceux qui, malgré leurs efforts, ne parviennent plus à joindre les deux bouts : une facture urgente, des besoins essentiels à couvrir, un quotidien à alléger.</p><p>Avec son projet <strong>Empowerment</strong>, il permet aussi aux enfants de familles défavorisées de participer à des activités sportives et musicales. Parce que chaque enfant mérite les mêmes chances !</p><p>Financé à 100 % par des dons, il transforme la générosité en soutien concret et direct. <strong>Votre don fait la différence. Ici, en Valais !</strong></p>'
+charity_link: 'https://www.vr.secours-d-hiver.ch'
+charity_link_label: 'Soutenir le Secours d’hiver'

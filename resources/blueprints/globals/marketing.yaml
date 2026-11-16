@@ -22,3 +22,81 @@ tabs:
               visibility: visible
               replicator_preview: true
               hide_display: false
+      -
+        display: 'Coup de cœur (page d''accueil)'
+        instructions: 'Bloc affiché sur la page d''accueil pour l''association soutenue. À mettre à jour chaque année.'
+        fields:
+          -
+            handle: charity_enabled
+            field:
+              type: toggle
+              display: 'Afficher le bloc Coup de cœur'
+              default: false
+          -
+            handle: charity_badge
+            field:
+              type: text
+              display: Badge
+              instructions: 'Ex. : Coup de cœur 2026'
+              width: 50
+              if:
+                charity_enabled: 'equals true'
+          -
+            handle: charity_name
+            field:
+              type: text
+              display: 'Nom de l''association'
+              width: 50
+              if:
+                charity_enabled: 'equals true'
+          -
+            handle: charity_logo
+            field:
+              type: assets
+              display: Logo
+              instructions: 'Idéalement SVG ou PNG à fond transparent.'
+              container: assets
+              folder: partners
+              max_files: 1
+              mode: list
+              allow_uploads: true
+              show_set_alt: true
+              if:
+                charity_enabled: 'equals true'
+          -
+            handle: charity_title
+            field:
+              type: text
+              display: Titre
+              if:
+                charity_enabled: 'equals true'
+          -
+            handle: charity_content
+            field:
+              type: bard
+              display: Texte
+              save_html: true
+              buttons:
+                - bold
+                - italic
+                - unorderedlist
+                - anchor
+              if:
+                charity_enabled: 'equals true'
+          -
+            handle: charity_link
+            field:
+              type: text
+              display: 'Lien (site de l''association)'
+              input_type: url
+              width: 50
+              if:
+                charity_enabled: 'equals true'
+          -
+            handle: charity_link_label
+            field:
+              type: text
+              display: 'Libellé du bouton'
+              width: 50
+              if:
+                charity_enabled: 'equals true'
