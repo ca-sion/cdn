@@ -128,7 +128,7 @@ content:
       -
         type: image
         attrs:
-          src: 'asset::assets::documents/2025-horaire.jpg'
+          src: ''
           alt: null
       -
         type: text

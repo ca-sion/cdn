@@ -4,7 +4,7 @@ blueprint: page
 title: Partenaires
 author: 668b8e8a-6f34-46cf-8776-6e9724209df3
 updated_by: 668b8e8a-6f34-46cf-8776-6e9724209df3
-updated_at: 1789430907
+updated_at: 1795445820
 template: partners/index
 use_meta_keywords: false
 no_index_page: false
@@ -36,6 +36,39 @@ content:
               -
                 type: text
                 text: '300 CHF - Sonepar Suisse SA'
+      -
+        type: listItem
+        content:
+          -
+            type: paragraph
+            attrs:
+              textAlign: left
+            content:
+              -
+                type: text
+                text: '200 CHF - Fiduciaire Rhodanienne SA, Sion'
+      -
+        type: listItem
+        content:
+          -
+            type: paragraph
+            attrs:
+              textAlign: left
+            content:
+              -
+                type: text
+                text: '50 CHF - Café Le Soleil, Sion'
+      -
+        type: listItem
+        content:
+          -
+            type: paragraph
+            attrs:
+              textAlign: left
+            content:
+              -
+                type: text
+                text: '50 CHF - Doggwiler Architecte, Sion'
   -
     type: heading
     attrs:

@@ -9,7 +9,7 @@ sitemap_priority: '0.5'
 sitemap_changefreq: daily
 override_twitter_settings: false
 updated_by: 668b8e8a-6f34-46cf-8776-6e9724209df3
-updated_at: 1762777365
+updated_at: 1795445742
 content:
   -
     type: heading
@@ -71,6 +71,25 @@ content:
       -
         type: text
         text: Visuels
+  -
+    type: paragraph
+    attrs:
+      textAlign: left
+    content:
+      -
+        type: text
+        text: 'Flyer 2026 : '
+      -
+        type: text
+        marks:
+          -
+            type: link
+            attrs:
+              href: 'statamic://asset::assets::documents/2026-flyer-a5.pdf'
+              rel: null
+              target: _blank
+              title: null
+        text: PDF
   -
     type: paragraph
     attrs:
