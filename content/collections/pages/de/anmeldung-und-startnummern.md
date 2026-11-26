@@ -3,7 +3,7 @@ id: e7b3cf06-559a-43a3-9b63-0e42e670e5c1
 origin: b45d1533-44ce-44e9-a141-b3303ae0de5d
 title: 'Anmeldung und Startnummern'
 updated_by: 668b8e8a-6f34-46cf-8776-6e9724209df3
-updated_at: 1770803586
+updated_at: 1795691048
 content:
   -
     type: heading
@@ -324,7 +324,7 @@ content:
             content:
               -
                 type: text
-                text: '11. Dezember 2025'
+                text: '12. Dezember 2026'
   -
     type: blockquote
     content:
@@ -335,7 +335,7 @@ content:
         content:
           -
             type: text
-            text: 'Melden Sie sich bis zum 7. Dezember 2025 an, um Ihren Namen auf der Startnummer zu haben.'
+            text: 'Melden Sie sich bis zum 29. Dezember 2026 an, um Ihren Namen auf der Startnummer zu haben.'
   -
     type: bulletList
     content:
@@ -355,7 +355,7 @@ content:
                 text: 'Klassen:'
               -
                 type: text
-                text: ' 30. November 2025.'
+                text: ' 22. November 2026.'
       -
         type: listItem
         content:
@@ -372,7 +372,7 @@ content:
                 text: 'Unternehmen:'
               -
                 type: text
-                text: ' 30. November 2025.'
+                text: ' 22. November 2026.'
   -
     type: heading
     attrs:
@@ -451,7 +451,7 @@ content:
             content:
               -
                 type: text
-                text: '🆕 Freitag, 11. Dezember 2026, von 19:30 bis 21:00 Uhr'
+                text: 'Freitag, 11. Dezember 2026, von 18:15 bis 20:30 Uhr'
       -
         type: listItem
         content:
@@ -462,7 +462,7 @@ content:
             content:
               -
                 type: text
-                text: 'Samstag, 12. Dezember 2026, ab 9.30 Uhr.'
+                text: 'Samstag, 12. Dezember 2026, ab 8.30 Uhr.'
       -
         type: listItem
         content:

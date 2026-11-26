@@ -76,7 +76,7 @@ content:
         text: 'T-Shirts von Texner'
       -
         type: text
-        text: ' für Ihr Team bis zum 8. November! Weitere Informationen finden Sie unten auf der Seite.'
+        text: ' für Ihr Team bis zum 11. November! Weitere Informationen finden Sie unten auf der Seite.'
   -
     type: heading
     attrs:
@@ -169,9 +169,7 @@ content:
                 marks:
                   -
                     type: bold
-                  -
-                    type: strike
-                text: '30. November 2025'
+                text: '22. November 2026'
       -
         type: listItem
         content:
@@ -277,9 +275,7 @@ content:
                 marks:
                   -
                     type: bold
-                  -
-                    type: strike
-                text: '30. November 2025'
+                text: '22. November 2026'
       -
         type: listItem
         content:
@@ -402,9 +398,7 @@ content:
                 marks:
                   -
                     type: bold
-                  -
-                    type: strike
-                text: '7. November 2025'
+                text: '11. November 2026'
       -
         type: listItem
         content:
