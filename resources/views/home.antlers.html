@@ -1,10 +1,11 @@
+{{ now_ch = now | timezone:'Europe/Zurich' | format:'Y-m-d H:i' }}
 {{ is_live = false }}
 {{ if race:live_link && race:live_active }}
     {{ if (race:live_schedules | count) == 0 }}
         {{ is_live = true }}
     {{ else }}
         {{ race:live_schedules }}
-            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+            {{ if (not start_date || now_ch >= (start_date | format:'Y-m-d H:i')) && (not end_date || now_ch <= (end_date | format:'Y-m-d H:i')) }}
                 {{ is_live = true }}
             {{ /if }}
         {{ /race:live_schedules }}
@@ -81,13 +82,14 @@
 
 {{ partial:charity }}
 
+{{ now_ch = now | timezone:'Europe/Zurich' | format:'Y-m-d H:i' }}
 {{ is_live = false }}
 {{ if race:live_link && race:live_active }}
     {{ if (race:live_schedules | count) == 0 }}
         {{ is_live = true }}
     {{ else }}
         {{ race:live_schedules }}
-            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+            {{ if (not start_date || now_ch >= (start_date | format:'Y-m-d H:i')) && (not end_date || now_ch <= (end_date | format:'Y-m-d H:i')) }}
                 {{ is_live = true }}
             {{ /if }}
         {{ /race:live_schedules }}
@@ -142,13 +144,14 @@
     </div>
 </section>
 
+{{ now_ch = now | timezone:'Europe/Zurich' | format:'Y-m-d H:i' }}
 {{ is_live = false }}
 {{ if race:live_link && race:live_active }}
     {{ if (race:live_schedules | count) == 0 }}
         {{ is_live = true }}
     {{ else }}
         {{ race:live_schedules }}
-            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+            {{ if (not start_date || now_ch >= (start_date | format:'Y-m-d H:i')) && (not end_date || now_ch <= (end_date | format:'Y-m-d H:i')) }}
                 {{ is_live = true }}
             {{ /if }}
         {{ /race:live_schedules }}
@@ -188,13 +191,14 @@
     </div>
 </section>
 
+{{ now_ch = now | timezone:'Europe/Zurich' | format:'Y-m-d H:i' }}
 {{ is_live = false }}
 {{ if race:live_link && race:live_active }}
     {{ if (race:live_schedules | count) == 0 }}
         {{ is_live = true }}
     {{ else }}
         {{ race:live_schedules }}
-            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+            {{ if (not start_date || now_ch >= (start_date | format:'Y-m-d H:i')) && (not end_date || now_ch <= (end_date | format:'Y-m-d H:i')) }}
                 {{ is_live = true }}
             {{ /if }}
         {{ /race:live_schedules }}
@@ -215,13 +219,14 @@
 </section>
 
 {{ if race:volunteer_registration_link}}
+{{ now_ch = now | timezone:'Europe/Zurich' | format:'Y-m-d H:i' }}
 {{ is_live = false }}
 {{ if race:live_link && race:live_active }}
     {{ if (race:live_schedules | count) == 0 }}
         {{ is_live = true }}
     {{ else }}
         {{ race:live_schedules }}
-            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+            {{ if (not start_date || now_ch >= (start_date | format:'Y-m-d H:i')) && (not end_date || now_ch <= (end_date | format:'Y-m-d H:i')) }}
                 {{ is_live = true }}
             {{ /if }}
         {{ /race:live_schedules }}

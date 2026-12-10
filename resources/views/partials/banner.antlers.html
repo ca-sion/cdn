@@ -1,5 +1,6 @@
+{{ now_ch = now | timezone:'Europe/Zurich' | format:'Y-m-d H:i' }}
 {{ banner:banners }}
-    {{ if active && (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+    {{ if active && (not start_date || now_ch >= (start_date | format:'Y-m-d H:i')) && (not end_date || now_ch <= (end_date | format:'Y-m-d H:i')) }}
     <section
         class="relative isolate flex items-center gap-x-6 overflow-hidden bg-gradient-to-r from-[#203365] via-blue-600 via-60% to-blue-800 to-80% px-6 py-2.5 sm:px-3.5 justify-center">
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
