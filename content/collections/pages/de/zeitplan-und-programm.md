@@ -19,13 +19,11 @@ content:
           -
             type: link
             attrs:
-              href: null
+              href: 'statamic://asset::assets::documents/2026-horaire.pdf'
               rel: null
               target: _blank
               title: null
-          -
-            type: strike
-        text: 'Course de Noël 2024'
+        text: 'Course de Noël 2026'
   -
     type: paragraph
     attrs:
@@ -34,6 +32,6 @@ content:
       -
         type: image
         attrs:
-          src: null
+          src: 'asset::assets::documents/2026-horaire.jpg'
           alt: null
 ---

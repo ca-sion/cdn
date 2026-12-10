@@ -40,7 +40,7 @@ content:
                   -
                     type: link
                     attrs:
-                      href: 'https://onreg.datasport.com/fr/course-de-noel-et-trail-des-chateaux-2025-sion'
+                      href: 'https://onreg.datasport.com/fr/course-de-noel-et-trail-des-chateaux-2026-sion'
                       rel: null
                       target: _blank
                       title: null
@@ -64,35 +64,21 @@ content:
                 text: Leichtathletikvereine
               -
                 type: text
-                text: ' : mithilfe dieser '
+                text: ' : mithilfe '
               -
                 type: text
                 marks:
                   -
                     type: link
                     attrs:
-                      href: 'statamic://asset::assets::documents/fo-inscriptions-groupes.xlsx'
+                      href: 'https://manager.coursedenoel.ch/registrations/group'
                       rel: null
-                      target: null
+                      target: _blank
                       title: null
-                text: Datei
+                text: 'dieses Online-Formulars'
               -
                 type: text
-                text: ', die Sie '
-              -
-                type: text
-                marks:
-                  -
-                    type: link
-                    attrs:
-                      href: inscriptions@coursedenoel.ch
-                      rel: null
-                      target: null
-                      title: null
-                text: hier
-              -
-                type: text
-                text: ' einsenden.'
+                text: .
       -
         type: listItem
         content:
@@ -199,35 +185,21 @@ content:
                 text: 'Gruppen mit mehr als 20 Personen'
               -
                 type: text
-                text: ' : mithilfe dieser '
+                text: ' : mithilfe '
               -
                 type: text
                 marks:
                   -
                     type: link
                     attrs:
-                      href: 'statamic://asset::assets::documents/fo-inscriptions-groupes.xlsx'
+                      href: 'https://manager.coursedenoel.ch/registrations/group'
                       rel: null
-                      target: null
+                      target: _blank
                       title: null
-                text: Datei
+                text: 'dieses Online-Formulars'
               -
                 type: text
-                text: ', die Sie '
-              -
-                type: text
-                marks:
-                  -
-                    type: link
-                    attrs:
-                      href: inscriptions@coursedenoel.ch
-                      rel: null
-                      target: null
-                      title: null
-                text: hier
-              -
-                type: text
-                text: ' einsenden.'
+                text: .
   -
     type: paragraph
     attrs:
@@ -335,7 +307,7 @@ content:
         content:
           -
             type: text
-            text: 'Melden Sie sich bis zum 29. Dezember 2026 an, um Ihren Namen auf der Startnummer zu haben.'
+            text: 'Melden Sie sich bis zum 29. November 2026 an, um Ihren Namen auf der Startnummer zu haben.'
   -
     type: bulletList
     content:
@@ -382,17 +354,6 @@ content:
       -
         type: text
         text: 'Anmeldung am selben Tag'
-  -
-    type: blockquote
-    content:
-      -
-        type: paragraph
-        attrs:
-          textAlign: left
-        content:
-          -
-            type: text
-            text: '⚠️ Keine Anmeldung vor Ort für die Kategorien Titi, Schüler C, Schüler B und Schüler A.'
   -
     type: bulletList
     content:

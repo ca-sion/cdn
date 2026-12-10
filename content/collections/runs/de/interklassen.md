@@ -114,7 +114,7 @@ content:
             content:
               -
                 type: text
-                text: '10 CHF pro Schüler/in (Kosten für Startnummer, Zeitmessung und Erinnerungspreis). Die Zahlung ist bis zum 01.12.2025 zu leisten.'
+                text: '10 CHF pro Schüler/in (Kosten für Startnummer, Zeitmessung und Erinnerungspreis). Die Zahlung ist bis zum 01.12.2026 zu leisten.'
       -
         type: listItem
         content:
@@ -164,7 +164,7 @@ content:
         marks:
           -
             type: bold
-        text: 'Frist: 30. November 2025'
+        text: 'Frist: 22. November 2026'
       -
         type: hardBreak
       -
@@ -453,7 +453,7 @@ content:
                 content:
                   -
                     type: text
-                    text: 12h57
+                    text: 12h05
       -
         type: tableRow
         content:
@@ -531,7 +531,7 @@ content:
                 content:
                   -
                     type: text
-                    text: 13h05
+                    text: 12h15
       -
         type: tableRow
         content:
@@ -609,7 +609,7 @@ content:
                 content:
                   -
                     type: text
-                    text: 13h13
+                    text: 12h25
       -
         type: tableRow
         content:
@@ -687,7 +687,7 @@ content:
                 content:
                   -
                     type: text
-                    text: 13h21
+                    text: 12h35
       -
         type: tableRow
         content:
@@ -765,7 +765,7 @@ content:
                 content:
                   -
                     type: text
-                    text: 13h28
+                    text: 12h45
       -
         type: tableRow
         content:
@@ -843,7 +843,7 @@ content:
                 content:
                   -
                     type: text
-                    text: 13h35
+                    text: 12h55
   -
     type: heading
     attrs:
@@ -871,7 +871,7 @@ content:
     content:
       -
         type: text
-        text: 'Die Preisverleihung für die drei besten Klassen pro Kategorie findet zwischen dem 15. und 18. Dezember statt.'
+        text: 'Die Preisverleihung für die drei besten Klassen pro Kategorie findet zwischen dem 14. und 18. Dezember statt.'
   -
     type: heading
     attrs:
@@ -905,7 +905,7 @@ content:
             content:
               -
                 type: text
-                text: 'am Freitag, den 28. November 2025, um 17:15 Uhr'
+                text: 'am Freitag, den 27. November 2026, um 17:15 Uhr'
       -
         type: listItem
         content:
@@ -916,7 +916,7 @@ content:
             content:
               -
                 type: text
-                text: 'und Freitag, den 5. Dezember 2025, um 17:15 Uhr'
+                text: 'und Freitag, den 4. Dezember 2026, um 17:15 Uhr'
   -
     type: paragraph
     attrs:
@@ -938,7 +938,7 @@ content:
             content:
               -
                 type: text
-                text: 'Am Freitag, den 12. Dezember 2024, um 17.30 Uhr. Treffpunkt vor der „Katharina“ auf der Spitze des Place de la Planta.'
+                text: 'Am Freitag, den 11. Dezember 2026, um 17:30 Uhr. Treffpunkt vor der „Katharina“ auf der Spitze des Place de la Planta.'
   -
     type: heading
     attrs:
@@ -958,7 +958,7 @@ content:
     content:
       -
         type: text
-        text: 'Die Startnummern müssen ab 10:30 Uhr von der verantwortlichen Begleitperson der Klasse in der Sporthalle des Collège de la Planta, rechts am oberen Ende der Avenue de la Gare (Aula de la Planta), abgeholt werden.'
+        text: 'Die Startnummern müssen ab 8:30 Uhr von der verantwortlichen Begleitperson der Klasse in der Sporthalle des Collège de la Planta, rechts am oberen Ende der Avenue de la Gare (Aula de la Planta), abgeholt werden.'
   -
     type: heading
     attrs:
@@ -970,7 +970,7 @@ content:
         marks:
           -
             type: bold
-        text: Abreise
+        text: Start
   -
     type: paragraph
     attrs:
@@ -986,7 +986,7 @@ content:
     content:
       -
         type: text
-        text: '🆕 Die Startnummern können bereits am Vortag des Rennens, Freitag, 12. Dezember, von 19:30 bis 21:00 Uhr abgeholt werden.'
+        text: 'Die Startnummern können bereits am Vortag des Rennens, Freitag, 11. Dezember, von 18:15 bis 20:30 Uhr abgeholt werden.'
   -
     type: heading
     attrs:

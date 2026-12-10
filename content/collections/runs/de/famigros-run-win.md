@@ -130,7 +130,7 @@ content:
     content:
       -
         type: text
-        text: 'Verloste Gewinne (2024) :'
+        text: 'Verloste Gewinne :'
   -
     type: bulletList
     content:

@@ -120,7 +120,7 @@ content:
             content:
               -
                 type: text
-                text: '14.00 Uhr: Festzelt, Place de la Planta'
+                text: '13.30 Uhr: Festzelt, Place de la Planta'
       -
         type: listItem
         content:
@@ -131,7 +131,7 @@ content:
             content:
               -
                 type: text
-                text: '19.00 Uhr: Festzelt, Place de la Planta'
+                text: '19.15 Uhr: Festzelt, Place de la Planta'
   -
     type: paragraph
     attrs:
@@ -161,7 +161,7 @@ content:
         marks:
           -
             type: bold
-        text: Abreise
+        text: Start
       -
         type: hardBreak
         marks:

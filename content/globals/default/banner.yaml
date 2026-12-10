@@ -3,3 +3,16 @@ banners:
     id: m4j8x2k1
     active: true
     text: '<p>Inscriptions ouvertes. <a target="_blank" href="https://manager.coursedenoel.ch/courses/remplissage">Voir le taux de remplissage 🔗</a></p>'
+    end_date: '2026-12-11 20:00'
+  -
+    id: mxhj4ul6
+    active: true
+    start_date: '2026-12-12 21:00'
+    end_date: '2026-12-17 20:00'
+    text: '<p>📦 <a href="statamic://entry::c660ef34-6294-4069-9b31-b597bf0e4d37">Objets perdus</a></p>'
+  -
+    id: mxhjgpqc
+    active: true
+    start_date: '2026-12-12 18:00'
+    end_date: '2027-02-28 23:00'
+    text: '<p>📷 <a target="_blank" href="statamic://entry::794494fa-cd55-496b-aed3-4ccfcab5089c">Photos de la course</a></p>'
