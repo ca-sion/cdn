@@ -1,3 +1,16 @@
+{{ is_live = false }}
+{{ if race:live_link && race:live_active }}
+    {{ if (race:live_schedules | count) == 0 }}
+        {{ is_live = true }}
+    {{ else }}
+        {{ race:live_schedules }}
+            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+                {{ is_live = true }}
+            {{ /if }}
+        {{ /race:live_schedules }}
+    {{ /if }}
+{{ /if }}
+
 <section>
     <!-- Container -->
     <div class="relative mx-auto flex w-full max-w-[1120px] flex-col items-start px-5 py-8 md:px-10 md:py-12 lg:py-16">
@@ -23,24 +36,24 @@
             {{ if race:startlists_link }}
             <a href="{{ race:startlists_link }}" class="button-secondary">{{ trans:site.entrylists }}</a>
             {{ /if }}
-            {{ if race:live_link }}
+            {{ if is_live }}
             <a href="{{ race:live_link }}" class="button-secondary">🔴 Live</a>
             {{ /if }}
             {{ if race:date <= today && race:result_link }}
             <a href="{{ race:result_link }}" class="button-primary">{{ trans:site.results }}</a>
             {{ /if }}
         </div>
-        {{ if race:live_link || race:teaser_link }}
+        {{ if is_live || race:teaser_link }}
         <!-- Image Container -->
-        <a href="{{ race:live_link ?? race:teaser_link }}"
+        <a href="{{ is_live ? race:live_link : race:teaser_link }}"
             class="relative bottom-0 left-auto right-0 top-auto mt-20 inline-block h-[480px] w-full font-bold text-primary lg:absolute lg:h-64 lg:w-64">
             <img src="{{ glide :src="race:illustration" height="600" }}" alt="{{ race:illustration:alt ?? 'Photo' }}"
-                {{ if not race:live_link }} style="color: red;"{{ /if }}
+                {{ if not is_live }} style="color: red;"{{ /if }}
                 class="relative bottom-0 left-auto right-0 top-auto inline-block h-full w-full -rotate-3 rounded-xl object-cover lg:-rotate-6" />
             <div class="absolute inset-0 z-10 h-full -rotate-6 rounded-xl bg-[#00000033] lg:-rotate-3"></div>
             <div class="absolute inset-0 -z-10 h-full rounded-2xl bg-black"></div>
             <div class="absolute bottom-1/2 left-1/2 right-auto top-auto z-10 inline-block -translate-x-1/2 translate-y-1/2">
-                {{ if not race:live_link }}
+                {{ if not is_live }}
                 <iconify-icon icon="solar:play-circle-bold" height="48" style="background-color: #000000; border-radius: 50px;color: white;"></iconify-icon>
                 {{ else }}
                 <iconify-icon icon="material-symbols-light:motion-play" height="48" style="background-color: rgb(214, 28, 28); border-radius: 50px;color: white;"></iconify-icon>
@@ -60,13 +73,26 @@
         class="absolute bottom-auto left-auto right-0 top-0 -z-10 inline-block max-[479px]:hidden" />
 </section>
 
-{{ if race:live_link }}
+{{ if is_live }}
 <section class="mx-auto w-full max-w-7xl px-5 py-8 md:px-10 md:py-12 lg:py-16">
     <iframe src="{{ race:live_link }}" width="100%" style="aspect-ratio: 16/9; min-height: 340px;" frameborder="0" scrolling="no" allow="autoplay" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
 </section>
 {{ /if }}
 
 {{ partial:charity }}
+
+{{ is_live = false }}
+{{ if race:live_link && race:live_active }}
+    {{ if (race:live_schedules | count) == 0 }}
+        {{ is_live = true }}
+    {{ else }}
+        {{ race:live_schedules }}
+            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+                {{ is_live = true }}
+            {{ /if }}
+        {{ /race:live_schedules }}
+    {{ /if }}
+{{ /if }}
 
 <section>
     <!-- Container -->
@@ -116,6 +142,19 @@
     </div>
 </section>
 
+{{ is_live = false }}
+{{ if race:live_link && race:live_active }}
+    {{ if (race:live_schedules | count) == 0 }}
+        {{ is_live = true }}
+    {{ else }}
+        {{ race:live_schedules }}
+            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+                {{ is_live = true }}
+            {{ /if }}
+        {{ /race:live_schedules }}
+    {{ /if }}
+{{ /if }}
+
 <section>
     <!-- Container -->
     <div class="mx-auto max-w-7xl px-5 py-8 md:px-10 md:py-12 lg:py-16">
@@ -149,6 +188,19 @@
     </div>
 </section>
 
+{{ is_live = false }}
+{{ if race:live_link && race:live_active }}
+    {{ if (race:live_schedules | count) == 0 }}
+        {{ is_live = true }}
+    {{ else }}
+        {{ race:live_schedules }}
+            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+                {{ is_live = true }}
+            {{ /if }}
+        {{ /race:live_schedules }}
+    {{ /if }}
+{{ /if }}
+
 <section>
     <!-- Container -->
     <div class="mx-auto w-full max-w-7xl px-5 py-8 md:px-10 md:py-12 lg:py-16">
@@ -163,6 +215,19 @@
 </section>
 
 {{ if race:volunteer_registration_link}}
+{{ is_live = false }}
+{{ if race:live_link && race:live_active }}
+    {{ if (race:live_schedules | count) == 0 }}
+        {{ is_live = true }}
+    {{ else }}
+        {{ race:live_schedules }}
+            {{ if (not start_date || now >= start_date) && (not end_date || now <= end_date) }}
+                {{ is_live = true }}
+            {{ /if }}
+        {{ /race:live_schedules }}
+    {{ /if }}
+{{ /if }}
+
 <section>
     <!-- Container -->
     <div class="mx-auto max-w-7xl px-5 py-8 md:px-10 md:py-12 lg:py-16">

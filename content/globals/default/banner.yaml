@@ -1,2 +1,5 @@
-has_banner: true
-text: '<p>Inscriptions ouvertes. <a target="_blank" href="https://manager.coursedenoel.ch/courses/remplissage">Voir le taux de remplissage 🔗</a></p>'
+banners:
+  -
+    id: m4j8x2k1
+    active: true
+    text: '<p>Inscriptions ouvertes. <a target="_blank" href="https://manager.coursedenoel.ch/courses/remplissage">Voir le taux de remplissage 🔗</a></p>'

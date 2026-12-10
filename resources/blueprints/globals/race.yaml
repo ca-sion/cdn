@@ -56,6 +56,71 @@ tabs:
             field:
               type: link
               display: Live
+              instructions: "URL du flux vidéo live (iframe)."
+              listable: hidden
+              instructions_position: above
+              visibility: visible
+              replicator_preview: true
+              hide_display: false
+          -
+            handle: live_active
+            field:
+              default: false
+              type: toggle
+              display: 'Activer le live'
+              instructions: "Activez pour afficher le live. Si des créneaux sont définis ci-dessous, le live ne s'affichera que pendant ces créneaux."
+              listable: hidden
+              instructions_position: above
+              visibility: visible
+              replicator_preview: true
+              hide_display: false
+          -
+            handle: live_schedules
+            field:
+              fields:
+                -
+                  handle: start_date
+                  field:
+                    mode: single
+                    inline: false
+                    full_width: false
+                    columns: 1
+                    rows: 1
+                    time_enabled: true
+                    time_seconds_enabled: false
+                    type: date
+                    display: Début
+                    width: 50
+                    listable: hidden
+                    instructions_position: above
+                    visibility: visible
+                    replicator_preview: true
+                    hide_display: false
+                -
+                  handle: end_date
+                  field:
+                    mode: single
+                    inline: false
+                    full_width: false
+                    columns: 1
+                    rows: 1
+                    time_enabled: true
+                    time_seconds_enabled: false
+                    type: date
+                    display: Fin
+                    width: 50
+                    listable: hidden
+                    instructions_position: above
+                    visibility: visible
+                    replicator_preview: true
+                    hide_display: false
+              mode: table
+              reorderable: true
+              fullscreen: true
+              add_row: 'Ajouter un créneau'
+              type: grid
+              display: 'Créneaux du live'
+              instructions: "Optionnel. Définissez un ou plusieurs jours et horaires d'activation du live. Laissez vide pour afficher le live en continu tant qu'il est activé."
               listable: hidden
               instructions_position: above
               visibility: visible
