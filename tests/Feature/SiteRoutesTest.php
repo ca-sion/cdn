@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use Illuminate\Support\Carbon;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
 class SiteRoutesTest extends TestCase
@@ -13,9 +14,7 @@ class SiteRoutesTest extends TestCase
         parent::tearDown();
     }
 
-    /**
-     * @dataProvider frenchPagesProvider
-     */
+    #[DataProvider('frenchPagesProvider')]
     public function test_french_pages_return_successful_response(string $uri): void
     {
         $this->get($uri)->assertStatus(200);
@@ -46,9 +45,7 @@ class SiteRoutesTest extends TestCase
         ];
     }
 
-    /**
-     * @dataProvider germanPagesProvider
-     */
+    #[DataProvider('germanPagesProvider')]
     public function test_german_pages_return_successful_response(string $uri): void
     {
         $this->get($uri)->assertStatus(200);
@@ -75,9 +72,7 @@ class SiteRoutesTest extends TestCase
         ];
     }
 
-    /**
-     * @dataProvider runsProvider
-     */
+    #[DataProvider('runsProvider')]
     public function test_runs_pages_return_successful_response(string $uri): void
     {
         $this->get($uri)->assertStatus(200);
@@ -127,5 +122,15 @@ class SiteRoutesTest extends TestCase
     public function test_control_panel_login_is_accessible(): void
     {
         $this->get('/cp/auth/login')->assertStatus(200);
+    }
+
+    public function test_sitemap_is_accessible(): void
+    {
+        $this->get('/sitemap.xml')
+            ->assertStatus(200)
+            ->assertHeader('Content-Type', 'application/xml; charset=UTF-8')
+            ->assertSee('<urlset', false)
+            ->assertSee('/courses/elites', false)
+            ->assertSee('/de/rennen/interklassen', false);
     }
 }

@@ -1,7 +1,7 @@
 name: 'Michael Ravedoni'
 super: true
 id: 668b8e8a-6f34-46cf-8776-6e9724209df3
-password_hash: $2y$10$2fckkA68dZJ3dOPv/sUzLOnQUfaBF.qxJ.8oyVVEslcY78nBV58Xa
+password_hash: $2y$12$hS6DHQd/4/KMfcLsiAumHuaJa/o9qkwZbNkT5Nnr2hudQkgEnJteq
 preferences:
   collections:
     partners:
@@ -21,6 +21,3 @@ preferences:
         - title
         - order
         - slug
-  assets:
-    assets:
-      mode: grid

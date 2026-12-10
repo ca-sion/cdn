@@ -85,15 +85,3 @@ tabs:
               type: template
               display: Template
               localizable: true
-  SEO:
-    display: SEO
-    sections:
-      -
-        fields:
-          -
-            handle: seo
-            field:
-              type: seo_pro
-              listable: false
-              display: SEO
-              localizable: false
