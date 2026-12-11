@@ -1,4 +1,4 @@
-date: '2026-12-12'
+date: '2026-12-12 00:00'
 startlists_link: 'https://results.datasport.com/fr/course/course-de-noel-et-trail-des-chateaux-2026-sion/startlist'
 result_link: 'https://results.datasport.com/fr/course/course-de-noel-et-trail-des-chateaux-2026-sion/ranking'
 registration_link: 'https://onreg.datasport.com/course-de-noel-et-trail-des-chateaux-2026-sion'
@@ -7,7 +7,7 @@ live_active: true
 live_schedules:
   -
     id: mxhj1lcm
-    start_date: '2026-12-12 08:45'
+    start_date: '2026-12-12 08:00'
     end_date: '2026-12-12 21:00'
 volunteer_registration_link: 'https://docs.google.com/forms/d/e/1FAIpQLSd5qkxkXJBERT3Dumv9aZ4vasL3qmAxLj_aU7O3geCEHsN4-g/viewform'
 teaser_link: 'https://www.instagram.com/reel/DRNDyS7Dcz7'
