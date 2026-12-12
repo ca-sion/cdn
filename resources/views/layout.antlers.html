@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site:short_locale }}">
+<html lang="{{ site:short_locale }}" class="scroll-smooth">
 
 <head>
     <meta charset="utf-8">
@@ -10,7 +10,7 @@
     {{ vite src="resources/js/site.js|resources/css/site.css" }}
     <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.7/dist/cdn.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.0.0/dist/iconify-icon.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.0.0/dist/iconify-icon.min.js" defer></script>
 
     {{ alt_seo:meta }}
     {{ ssk:head }}
@@ -18,11 +18,16 @@
 </head>
 
 <body data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg">
+        {{ trans:site.skip_to_content }}
+    </a>
     <div class="relative">
 
         {{ partial:navigation}}
 
-        {{ template_content }}
+        <main id="main-content">
+            {{ template_content }}
+        </main>
 
         {{ partial:footer}}
 
@@ -31,7 +36,9 @@
     <!-- Scripts -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script>
-        AOS.init();
+        AOS.init({
+            disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        });
     </script>
 
     {{ stack:bottom }}

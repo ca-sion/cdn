@@ -20,4 +20,10 @@ return [
     'block_c_become' => '',
     'block_c_volunteer' => 'Freiwilliger',
     'block_c_text' => 'Möchten Sie am Rennen teilnehmen, können aber nicht laufen? Jedes Jahr entscheiden sich 300 Menschen, ihre Zeit zu spenden, um an der Organisation des Weihnachtslaufs teilzunehmen.',
+    'skip_to_content' => 'Zum Hauptinhalt springen',
+    'main_navigation' => 'Hauptnavigation',
+    'watch_live' => 'Live ansehen',
+    'watch_teaser' => 'Teaser ansehen',
+    'live_stream_title' => 'Course de Noël im Livestream',
+    'open_in_fullscreen' => 'Im Vollbildmodus öffnen',
 ];
