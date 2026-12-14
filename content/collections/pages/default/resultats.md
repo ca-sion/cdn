@@ -23,6 +23,19 @@ content:
           -
             type: link
             attrs:
+              href: 'https://results.datasport.com/fr/course/course-de-noel-et-trail-des-chateaux-2026-sion/ranking'
+              rel: null
+              target: _blank
+              title: null
+        text: 'Classement 2026'
+      -
+        type: hardBreak
+      -
+        type: text
+        marks:
+          -
+            type: link
+            attrs:
               href: 'https://datasport.com/live/ranking/?racenr=27168'
               rel: null
               target: _blank

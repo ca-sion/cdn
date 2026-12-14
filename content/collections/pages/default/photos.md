@@ -32,6 +32,22 @@ content:
           -
             type: link
             attrs:
+              href: 'https://photos.casion.ch/index.php?/category/116'
+              rel: null
+              target: _blank
+              title: null
+        text: 'Photos 2026'
+  -
+    type: paragraph
+    attrs:
+      textAlign: left
+    content:
+      -
+        type: text
+        marks:
+          -
+            type: link
+            attrs:
               href: 'https://photos.casion.ch/index.php?/category/94'
               rel: null
               target: _blank
